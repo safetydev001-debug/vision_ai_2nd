@@ -10,3 +10,5 @@ print(f"DEBUG: total={total}")
 age1 = int(input("작업자 1: "))
 age2 = int(input("작업자 2: "))
 print(f"평균: {(age1+age2)/2}")
+
+print("hello")
